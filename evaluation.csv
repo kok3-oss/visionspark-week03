@@ -1,0 +1,12 @@
+
+Test_ID,Test,Expected_Behavior,Actual_Behavior,Status
+T01,Initial indexing,8 records with metadata,8 workshops loaded successfully,Pass
+T02,Upsert,Update existing W01,Advanced Python updated successfully,Pass
+T03,Deletion,Deleted record must not appear,W08 not found; 7 records remain,Pass
+T04,Zero vector,Handle empty query safely,Empty query score returned 0.0,Pass
+T05,Exact query,Find Python workshop,W01 score 0.7454,Pass
+T06,Paraphrase-style query,Retrieve related Python workshop,W01 score 0.4472,Pass
+T07,Misspelling,Retrieve relevant ML workshop,W03 score 0.4330,Pass
+T08,Out-of-domain,No relevant result,No relevant results found,Pass
+T09,Rare course code,Find W08 workshop,W08 score 0.2132,Pass
+T10,Cloud search,Find cloud workshop,W05 score 0.7217,Pass

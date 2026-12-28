@@ -1,0 +1,2 @@
+# Week 03 baseline uses Python standard library only.
+# No external dependencies required.
